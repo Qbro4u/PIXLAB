@@ -359,10 +359,10 @@ class MiniPhotoshopApp:
         """Menampilkan jendela informasi tentang aplikasi dan pembuatnya."""
         messagebox.showinfo(
             "Tentang Aplikasi",
-            "Mini Photoshop\n"
+            "PIXLAB\n"
             "Proyek Mata Kuliah IF4073 Pemrosesan Citra Digital\n"
             "Kelas: Pengolahan Citra IF-C\n\n"
-            "Dibangun dengan Python, OpenCV, dan Tkinter.\n\n"
+            "Dibangun dengan Python, NumPy, dan Tkinter.\n\n"
             "--- Anggota Kelompok ---\n"
             "1. Grahito Ardianto Purnomo (123240001)\n"
             "2. Fahri Hidayatullah (123240002)\n"
