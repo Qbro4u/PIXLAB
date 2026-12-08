@@ -1,6 +1,6 @@
 # Mini Photoshop - Proyek Pengolahan Citra Digital
 
-Aplikasi desktop sederhana untuk pengolahan citra digital menggunakan Python, OpenCV, dan Tkinter.
+Aplikasi desktop sederhana untuk pengolahan citra digital menggunakan Python, dan Tkinter.
 
 ## Fitur
 - Membuka dan menyimpan citra (JPEG, PNG)
