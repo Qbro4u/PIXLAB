@@ -1,4 +1,4 @@
-# PIXLAB - Proyek Pengolahan Citra Digital
+# PIXELAB - Proyek Pengolahan Citra Digital
 
 Aplikasi desktop sederhana untuk pengolahan citra digital menggunakan Python, dan Tkinter.
 
